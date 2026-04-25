@@ -38,6 +38,7 @@ export default function Header() {
               Monad Testnet
             </div>
             <ConnectButton
+              label="Connect Wallet"
               chainStatus="icon"
               accountStatus={{
                 smallScreen: "avatar",
